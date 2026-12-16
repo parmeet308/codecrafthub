@@ -11,6 +11,7 @@
       --primary-dark: #7C3AED;
       --primary-light: #EDE9FE;
       --success: #F59E0B;        /* amber: success messages, "Completed" */
+      --success-dark: #D97706;
       --success-light: #FEF3C7;
       --danger: #EF4444;         /* red: delete/remove, errors */
       --danger-dark: #DC2626;
@@ -91,6 +92,9 @@
     .btn:disabled { opacity: .6; cursor: not-allowed; }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover:not(:disabled) { background: var(--primary-dark); }
+    .btn-success { background: var(--success); color: #1F2937; }   /* dark text: white on amber is hard to read */
+    .btn-success:hover:not(:disabled) { background: var(--success-dark); }
+    .btn-success .spinner { border-color: rgba(31, 41, 55, .3); border-top-color: #1F2937; }
     .btn-secondary { background: #fff; color: var(--text); border: 1px solid var(--border); }
     .btn-secondary:hover:not(:disabled) { background: var(--bg); }
     .btn-danger { background: var(--danger); color: #fff; }
@@ -276,7 +280,7 @@
           </div>
         </div>
         <div class="form-actions">
-          <button type="submit" class="btn btn-primary" id="save-btn">
+          <button type="submit" class="btn btn-success" id="save-btn">
             <span class="spinner"></span><span class="label">Save Changes</span>
           </button>
           <button type="button" class="btn btn-secondary" id="cancel-btn">Cancel</button>
