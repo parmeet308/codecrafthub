@@ -1,0 +1,14 @@
+{
+  // Live Server reloads the page when files in this folder change. The API rewrites
+  // courses.json (via courses.json.tmp) on every add/edit/remove, which would reload
+  // the dashboard mid-action, so those files are ignored. The first four entries are
+  // Live Server's defaults.
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    "**/*.scss",
+    "**/*.sass",
+    "**/*.ts",
+    "**/courses.json",
+    "**/courses.json.tmp"
+  ]
+}
